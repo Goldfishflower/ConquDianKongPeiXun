@@ -1,0 +1,50 @@
+scrathcar\freertos_hooks.o: ..\Users\freertos_hooks.c
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+scrathcar\freertos_hooks.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stddef.h
+scrathcar\freertos_hooks.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stdint.h
+scrathcar\freertos_hooks.o: ../Core/Inc/FreeRTOSConfig.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+scrathcar\freertos_hooks.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+scrathcar\freertos_hooks.o: ..\Users\usart1_comm.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+scrathcar\freertos_hooks.o: ../Core/Inc/stm32f4xx_hal_conf.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Include/core_cm4.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Include/cmsis_version.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+scrathcar\freertos_hooks.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c_ex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+scrathcar\freertos_hooks.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+scrathcar\freertos_hooks.o: ../Core/Inc/usart.h
+scrathcar\freertos_hooks.o: ../Core/Inc/main.h
+scrathcar\freertos_hooks.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\string.h
+scrathcar\freertos_hooks.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stdbool.h

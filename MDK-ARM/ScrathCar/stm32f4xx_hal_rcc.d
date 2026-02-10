@@ -1,0 +1,34 @@
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Core/Inc/stm32f4xx_hal_conf.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Include/core_cm4.h
+scrathcar\stm32f4xx_hal_rcc.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stdint.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Include/cmsis_version.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+scrathcar\stm32f4xx_hal_rcc.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stddef.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c_ex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+scrathcar\stm32f4xx_hal_rcc.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h

@@ -1,0 +1,39 @@
+scrathcar\motor_ctrl.o: ..\Users\motor_ctrl.c
+scrathcar\motor_ctrl.o: ..\Users\motor_ctrl.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+scrathcar\motor_ctrl.o: ../Core/Inc/stm32f4xx_hal_conf.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Include/core_cm4.h
+scrathcar\motor_ctrl.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stdint.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Include/cmsis_version.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+scrathcar\motor_ctrl.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+scrathcar\motor_ctrl.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stddef.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c_ex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+scrathcar\motor_ctrl.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+scrathcar\motor_ctrl.o: ../Core/Inc/main.h
+scrathcar\motor_ctrl.o: ..\Users\pwm_motor.h
+scrathcar\motor_ctrl.o: ../Core/Inc/tim.h
+scrathcar\motor_ctrl.o: C:\Keil_v5\ARM\Compiler 5.06\Bin\..\include\stdbool.h
